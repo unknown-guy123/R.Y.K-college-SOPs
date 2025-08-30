@@ -1,0 +1,21 @@
+body {
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+input {
+  width: 200px;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+}
+
+ul {
+  list-style-type: none;
+}
+
+li {
+  font-size: 18px;
+}
